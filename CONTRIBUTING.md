@@ -18,6 +18,9 @@ the owner. Do not disable protection to get a change through.
 
 Start a short feature/fix branch from current `origin/main`; keep one focused change
 per PR. Inspect the final diff and test results before merging through GitHub.
+For co-authored work, keep each complete `Co-authored-by: Name <email>` line in
+the squash commit message. Use an email address linked to the co-author's
+GitHub account and verify the attribution on the merged commit.
 After merging, fast-forward local main with `git pull --ff-only`. For a regression,
 use a revert on a new branch and another PR rather than rewriting main's history.
 
