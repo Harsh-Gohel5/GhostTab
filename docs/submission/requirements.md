@@ -40,7 +40,7 @@ tools as part of the event offering; that alone does not settle disclosure rules
 | Meta use | Real Spark trials and bounded worker integration; see [evaluations](../evaluations/meta.md) |
 | Technical evidence | Required web/API CI, isolated tests and versioned evidence; see [current status](../current-status.md) |
 | Public code access | GitHub reports public visibility; check the final landing page while signed out |
-| Open-source license | Owner decision pending; preserve third-party notices |
+| Open-source license | [MIT License](../../LICENSE) for GhostTab's original code. [Third-party asset notices](../../apps/web/public/connectors/ATTRIBUTION.md) are separate. |
 | Three-minute video | Not recorded/linked in this repository |
 | Live product access | Local app works; judge access needs an explicit plan |
 | Contributor list | Confirm all contributors on the submission form |

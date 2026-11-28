@@ -112,5 +112,8 @@ correct. GhostTab does not autonomously discover all relevant sources, continuou
 sync accounts, or send drafts. Real provider expiry/reconnection and additional
 account-consent checks remain deferred for broader release.
 
-Third-party brand assets retain their own rights and notices; see
-[asset attribution](apps/web/public/connectors/ATTRIBUTION.md).
+## License
+
+GhostTab's original code is licensed under the [MIT License](LICENSE).
+Third-party brand assets retain their own rights and notices.
+See [connector asset attribution](apps/web/public/connectors/ATTRIBUTION.md).
